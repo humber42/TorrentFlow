@@ -1,4 +1,4 @@
-# TorrentFlow 0.3.0
+# TorrentFlow 0.3.1
 
 Cliente BitTorrent en español para Windows x64 con Tauri 2, React y librqbit.
 
@@ -115,5 +115,7 @@ Quedan por validar el mapeo en routers físicos, la recuperación en redes difer
 - El ejecutable de pruebas de librqbit descargó el 100 % de Debian 13.8.0 amd64 netinst, 794.820.608 bytes, tras reabrir la descarga parcial. El SHA-256 coincidió con el archivo SHA256SUMS de Debian. Hash verificado 3770c7a54890f7574a68a8b402e553806a81d6bccfb379554caad3a9a857931e. La prueba se realizó con el motor en consola y dos ejecuciones, sin una sesión continua de 30 minutos.
 
 ## Licencia
+
+Consulta la [auditoría de dependencias de Windows](THIRD_PARTY_LICENSES.md). Desde la versión 0.3.1, el instalador incluye los avisos y las fuentes MPL en la carpeta licenses.
 
 El código propio de TorrentFlow se distribuye bajo [Apache License 2.0](LICENSE). Los componentes de terceros conservan sus licencias originales. Consulta los [avisos de atribución](NOTICE) y la [licencia de Inter](licenses/Inter-OFL.txt).

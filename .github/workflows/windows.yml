@@ -13,6 +13,11 @@ jobs:
       - run: npm ci
       - run: npm run build
       - run: cargo test --workspace --release --locked --manifest-path src-tauri/Cargo.toml
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python lab/licenses.py --check
+      - run: node lab/check-bundle.mjs
       - run: npm run package
       - uses: actions/upload-artifact@v4
         with:

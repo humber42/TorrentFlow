@@ -2,7 +2,7 @@
   "name": "torrentflow",
   "private": true,
   "license": "Apache-2.0",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "scripts": {
     "build": "tsc && vite build",
     "package": "tauri build"

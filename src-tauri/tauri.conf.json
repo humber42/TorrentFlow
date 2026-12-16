@@ -1,6 +1,6 @@
 {
   "productName": "TorrentFlow",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "identifier": "app.torrentflow.desktop",
   "build": {
     "frontendDist": "../dist",
@@ -17,5 +17,20 @@
       }
     ]
   },
-  "bundle": { "active": true, "targets": ["nsis"], "icon": ["icons/icon.ico"] }
+  "bundle": {
+    "active": true,
+    "targets": [
+      "nsis"
+    ],
+    "icon": [
+      "icons/icon.ico"
+    ],
+    "resources": {
+      "../LICENSE": "LICENSE",
+      "../NOTICE": "NOTICE",
+      "../licenses/Inter-OFL.txt": "licenses/Inter-OFL.txt",
+      "../licenses/THIRD_PARTY_NOTICES.txt": "licenses/THIRD_PARTY_NOTICES.txt",
+      "../licenses/MPL-SOURCES.zip": "licenses/MPL-SOURCES.zip"
+    }
+  }
 }

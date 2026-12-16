@@ -12,3 +12,7 @@ in src-tauri/vendor. Each component retains its original license.
 
 Inter is distributed under the SIL Open Font License 1.1.
 See licenses/Inter-OFL.txt for the copyright notice and license.
+
+Third-party notices and source availability are detailed in
+licenses/THIRD_PARTY_NOTICES.txt. The exact unmodified source archives
+for MPL-2.0 components are included in licenses/MPL-SOURCES.zip.
