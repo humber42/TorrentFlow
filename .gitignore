@@ -1,0 +1,25 @@
+node_modules/
+dist/
+src-tauri/target/
+src-tauri/gen/
+*.log
+
+# Datos locales y credenciales
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.pfx
+*.db
+*.db-*
+*.sqlite*
+*.torrent
+!src-tauri/vendor/engine/resources/ubuntu-21.04-desktop-amd64.iso.torrent
+!src-tauri/vendor/engine/resources/ubuntu-21.04-live-server-amd64.iso.torrent
+*.iso
+*.exe
+__pycache__/
+.venv/
+.vscode/
+.idea/

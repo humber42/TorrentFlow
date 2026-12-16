@@ -1,0 +1,21 @@
+{
+  "productName": "TorrentFlow",
+  "version": "0.3.0",
+  "identifier": "app.torrentflow.desktop",
+  "build": {
+    "frontendDist": "../dist",
+    "beforeBuildCommand": "npm.cmd run build"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "TorrentFlow",
+        "width": 1100,
+        "height": 720,
+        "minWidth": 850,
+        "minHeight": 550
+      }
+    ]
+  },
+  "bundle": { "active": true, "targets": ["nsis"], "icon": ["icons/icon.ico"] }
+}

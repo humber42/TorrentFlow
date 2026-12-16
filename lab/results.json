@@ -1,0 +1,202 @@
+[
+  {
+    "proto": "tcp",
+    "round": 0,
+    "engine": "rust",
+    "success": true,
+    "first": 29,
+    "block": 29,
+    "piece": 41,
+    "total": 433
+  },
+  {
+    "proto": "tcp",
+    "round": 0,
+    "engine": "lt",
+    "success": true,
+    "first": 546,
+    "block": 546,
+    "piece": 546,
+    "total": 608
+  },
+  {
+    "proto": "tcp",
+    "round": 1,
+    "engine": "lt",
+    "success": true,
+    "first": 547,
+    "block": 547,
+    "piece": 547,
+    "total": 859
+  },
+  {
+    "proto": "tcp",
+    "round": 1,
+    "engine": "rust",
+    "success": true,
+    "first": 33,
+    "block": 33,
+    "piece": 41,
+    "total": 433
+  },
+  {
+    "proto": "tcp",
+    "round": 2,
+    "engine": "rust",
+    "success": true,
+    "first": 29,
+    "block": 29,
+    "piece": 40,
+    "total": 399
+  },
+  {
+    "proto": "tcp",
+    "round": 2,
+    "engine": "lt",
+    "success": true,
+    "first": 531,
+    "block": 546,
+    "piece": 546,
+    "total": 827
+  },
+  {
+    "proto": "tcp",
+    "round": 3,
+    "engine": "lt",
+    "success": true,
+    "first": 532,
+    "block": 532,
+    "piece": 532,
+    "total": 594
+  },
+  {
+    "proto": "tcp",
+    "round": 3,
+    "engine": "rust",
+    "success": true,
+    "first": 30,
+    "block": 30,
+    "piece": 44,
+    "total": 413
+  },
+  {
+    "proto": "tcp",
+    "round": 4,
+    "engine": "rust",
+    "success": true,
+    "first": 29,
+    "block": 29,
+    "piece": 37,
+    "total": 425
+  },
+  {
+    "proto": "tcp",
+    "round": 4,
+    "engine": "lt",
+    "success": true,
+    "first": 531,
+    "block": 531,
+    "piece": 531,
+    "total": 796
+  },
+  {
+    "proto": "utp",
+    "round": 0,
+    "engine": "rust",
+    "success": true,
+    "first": 34,
+    "block": 40,
+    "piece": 52,
+    "total": 592
+  },
+  {
+    "proto": "utp",
+    "round": 0,
+    "engine": "lt",
+    "success": true,
+    "first": 531,
+    "block": 531,
+    "piece": 531,
+    "total": 1312
+  },
+  {
+    "proto": "utp",
+    "round": 1,
+    "engine": "lt",
+    "success": true,
+    "first": 546,
+    "block": 546,
+    "piece": 546,
+    "total": 952
+  },
+  {
+    "proto": "utp",
+    "round": 1,
+    "engine": "rust",
+    "success": true,
+    "first": 32,
+    "block": 32,
+    "piece": 50,
+    "total": 478
+  },
+  {
+    "proto": "utp",
+    "round": 2,
+    "engine": "rust",
+    "success": true,
+    "first": 36,
+    "block": 74,
+    "piece": 86,
+    "total": 573
+  },
+  {
+    "proto": "utp",
+    "round": 2,
+    "engine": "lt",
+    "success": true,
+    "first": 530,
+    "block": 530,
+    "piece": 530,
+    "total": 1015
+  },
+  {
+    "proto": "utp",
+    "round": 3,
+    "engine": "lt",
+    "success": true,
+    "first": 546,
+    "block": 546,
+    "piece": 546,
+    "total": 1217
+  },
+  {
+    "proto": "utp",
+    "round": 3,
+    "engine": "rust",
+    "success": true,
+    "first": 32,
+    "block": 38,
+    "piece": 50,
+    "total": 711
+  },
+  {
+    "proto": "utp",
+    "round": 4,
+    "engine": "rust",
+    "success": true,
+    "first": 32,
+    "block": 32,
+    "piece": 50,
+    "total": 795
+  },
+  {
+    "proto": "utp",
+    "round": 4,
+    "engine": "lt",
+    "success": true,
+    "first": 547,
+    "block": 547,
+    "piece": 547,
+    "total": 922
+  }
+]

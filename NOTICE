@@ -1,0 +1,14 @@
+TorrentFlow
+Copyright 2026 TorrentFlow contributors
+
+This product includes modified versions of librqbit and
+librqbit-tracker-comms 9.1.0 by Igor Katson and contributors.
+Source https://github.com/ikatson/rqbit
+License Apache-2.0
+
+TorrentFlow modifications include peer monitoring, connection scheduling,
+selective file storage and tracker diagnostics. Modified files are marked
+in src-tauri/vendor. Each component retains its original license.
+
+Inter is distributed under the SIL Open Font License 1.1.
+See licenses/Inter-OFL.txt for the copyright notice and license.

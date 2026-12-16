@@ -1,0 +1,21 @@
+name: TorrentFlow Windows
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  installer:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci
+      - run: npm run build
+      - run: cargo test --workspace --release --locked --manifest-path src-tauri/Cargo.toml
+      - run: npm run package
+      - uses: actions/upload-artifact@v4
+        with:
+          name: TorrentFlow-Windows
+          path: src-tauri/target/release/bundle/nsis/*setup.exe
+          if-no-files-found: error
